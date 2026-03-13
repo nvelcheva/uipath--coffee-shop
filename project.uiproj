@@ -1,0 +1,6 @@
+{
+  "Name": "reports from coffee shops in Excel format",
+  "ProjectType": "Process",
+  "Description": "Each day, ACME's sales department receives reports from coffee shops in Excel format.\r\nA dedicated member of the team extracts the data from each report, merges it into an excel spreadsheet, and then creates a pivot table and a chart based on the merged data.",
+  "MainFile": "Main.xaml"
+}
